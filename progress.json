@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:03:08.254Z",
+  "generated_at": "2026-12-25T17:04:48.768Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -127,9 +127,9 @@
       "url": "https://www.deep-ml.com/problems/34",
       "path": "problems/0034-one-hot-encoding-of-nominal-values",
       "first_solved_at": "2026-12-25T17:03:07.225Z",
-      "last_pushed_at": "2026-12-25T17:03:07.225Z",
+      "last_pushed_at": "2026-12-25T17:04:47.781Z",
       "language": "python",
-      "lines": 14
+      "lines": 13
     }
   }
 }

@@ -9,6 +9,5 @@ def to_categorical(x, n_col=None):
 
     ans = np.zeros((len(x), n_col)) 
 
-    for i, val in enumerate(x):
-        ans[i][val] = 1
+    ans[np.arange(len(x)), x] = 1
     return ans
