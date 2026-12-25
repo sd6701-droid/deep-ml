@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T07:14:00.542Z",
+  "generated_at": "2026-12-25T07:50:40.605Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -104,6 +104,19 @@
       "last_pushed_at": "2026-12-25T07:13:59.913Z",
       "language": "python",
       "lines": 22
+    },
+    "problem:33": {
+      "kind": "problem",
+      "id": "33",
+      "title": "Generate Random Subsets of a Dataset",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/33",
+      "path": "problems/0033-generate-random-subsets-of-a-dataset",
+      "first_solved_at": "2026-12-25T07:50:39.988Z",
+      "last_pushed_at": "2026-12-25T07:50:39.988Z",
+      "language": "python",
+      "lines": 20
     }
   }
 }
