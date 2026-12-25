@@ -10,9 +10,5 @@ def make_diagonal(x: Union[torch.Tensor, list, "np.ndarray"]) -> torch.Tensor:
     # ✏️  Your code here
 
     x = torch.as_tensor(x)
-    ans = torch.zeros(len(x), len(x), dtype=x.dtype, device = x.device)
-
-    ans[torch.arange(len(x), device = x.device), torch.arange(len(x), device = x.device)] = x
-
-
+    ans = torch.diag_embed(x)
     return ans
