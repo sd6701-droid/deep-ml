@@ -1,10 +1,18 @@
-import numpy as np
+import torch
+from typing import Union
 
-def make_diagonal(x):
-    # Your code here
+def make_diagonal(x: Union[torch.Tensor, list, "np.ndarray"]) -> torch.Tensor:
+    """Return a diagonal matrix whose diagonal elements are the 1-D values in `x`.
+    If `x` is not a torch tensor it will be converted automatically.
+    
+    Hint: `torch.diag_embed` makes this very short!
+    """
+    # ✏️  Your code here
 
-    ans = np.zeros((len(x), len(x)))
+    x = torch.as_tensor(x)
+    ans = torch.zeros(len(x), len(x), dtype=x.dtype, device = x.device)
 
-    ans[np.arange(len(x)), np.arange(len(x))] = x
+    ans[torch.arange(len(x), device = x.device), torch.arange(len(x), device = x.device)] = x
 
-    return ans 
+
+    return ans
