@@ -15,15 +15,21 @@ def batch_iterator(X, y=None, batch_size=64):
     """
     # Hint: Use DataLoader with shuffle=False to preserve sample order.
 
-    n = X.shape[0]
-
-    X_new = torch.split(X, batch_size, dim = 0)
+    
 
 
     if y is None: 
-        return X_new
+        dataset = TensorDataset(X)
+    else:
+        dataset = TensorDataset(X, y)
 
-    y_new = torch.split(y, batch_size, dim = 0)
+
+
+    loader = DataLoader(dataset, batch_size = batch_size, shuffle = False)
+    
+
+    if y is None: 
+        return [batch[0] for batch in loader]
 
     
-    return [[x, y] for (x, y) in zip(X_new, y_new)]
+    return [[x, y] for (x, y) in loader]
