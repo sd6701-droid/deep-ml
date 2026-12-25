@@ -1,14 +1,29 @@
-import numpy as np
+import torch
+from torch.utils.data import TensorDataset, DataLoader
 
 def batch_iterator(X, y=None, batch_size=64):
-    # Your code here
+    """
+    Batch iterator for a dataset represented as PyTorch tensors.
 
-    X_new = np.array_split(X, range(batch_size, len(X), batch_size))
-    
+    Args:
+        X: Tensor of shape (n_samples, n_features)
+        y: Optional Tensor of shape (n_samples,)
+        batch_size: Number of samples per batch
 
-    if y is None:
+    Returns:
+        List of Tensor batches (or [X_batch, y_batch] pairs if y is provided)
+    """
+    # Hint: Use DataLoader with shuffle=False to preserve sample order.
+
+    n = X.shape[0]
+
+    X_new = torch.split(X, batch_size, dim = 0)
+
+
+    if y is None: 
         return X_new
-    
-    y_new = np.array_split(y, range(batch_size, len(y), batch_size))
 
-    return [[x, y] for x, y in (zip(X_new, y_new))]
+    y_new = torch.split(y, batch_size, dim = 0)
+
+    
+    return [[x, y] for (x, y) in zip(X_new, y_new)]
