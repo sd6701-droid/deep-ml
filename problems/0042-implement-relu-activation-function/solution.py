@@ -1,6 +1,15 @@
-def relu(z: float) -> float:
+import torch
+import torch.nn.functional as F
+def relu(z: float) -> torch.Tensor:
+    """
+    Implements the ReLU activation function using PyTorch.
+    
+    Args:
+        z: A float input value.
+    
+    Returns:
+        A torch.Tensor with ReLU applied (max(0, z)).
+    """
     # Your code here
 
-    if z > 0:
-        return z
-    return 0
+    return F.relu(torch.tensor(z))
