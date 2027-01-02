@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T21:59:02.266Z",
+  "generated_at": "2027-01-02T15:13:22.161Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -297,6 +297,19 @@
       "path": "math/0024-information-theory-entropy",
       "first_solved_at": "2027-01-01T21:59:01.435Z",
       "last_pushed_at": "2027-01-01T21:59:01.435Z"
+    },
+    "problem:303": {
+      "kind": "problem",
+      "id": "303",
+      "title": "Forward Diffusion Process",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/303",
+      "path": "problems/0303-forward-diffusion-process",
+      "first_solved_at": "2027-01-02T15:13:21.263Z",
+      "last_pushed_at": "2027-01-02T15:13:21.263Z",
+      "language": "python",
+      "lines": 32
     }
   }
 }
